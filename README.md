@@ -1,78 +1,41 @@
-Creators.app – Frontend Assignment
+# Creators.app
 
-A web app where creators can sign up and manage paid 1:1 calls with fans and brands. Built from a Figma design.
+A frontend assignment built with React, JavaScript, CSS and Vite from a Figma design. It covers the creator login, profile setup and booking flows. There is no backend, so data is not saved.
 
-Note: This is a frontend-only project. There is no backend, so data is not saved. Refreshing the page starts the app again.
+## Run the project
 
-Features
-Onboarding: landing page, email and phone sign-in, OTP, create and forgot password
-Profile: photo upload with crop, name and username
-Website preview: choose a colour and font
-Bookings: call requests (accept, decline, undo), upcoming calls and call alerts
-Availability: weekly hours, copy hours, unavailable days and save
-Tech Stack
-Technology	Used for
-React 18	Screens and components
-JavaScript (JSX)	App logic
-CSS	Styling
-Vite	Running and building the project
-Google Fonts (Inter)	Typography
-Getting Started
+Install Node.js 18 or newer, then run:
 
-You need Node.js 18 or newer.
+    npm install
+    npm run dev
 
-bash
-npm install
-npm run dev
+## Demo login
 
-To create a production build:
+Email: aanya@example.com
+Password: any password except wrongpass
 
-bash
-npm run build
-Project Structure
-├── index.html          # Main page
-├── package.json        # Project settings and libraries
-├── vite.config.js      # Vite settings
-└── src
-    ├── main.jsx        # Starts the app
-    ├── Auth.jsx        # Login, sign up, profile, website preview
-    ├── Bookings.jsx    # Bookings and availability
-    └── s.css           # Colours, spacing and layout
-Demo Login
+To open bookings directly, add #bookings to the end of the URL and reload.
 
-No real account is needed.
+## Note
 
-User	What to enter
-Existing user	aanya@example.com and any password except wrongpass
-New user	Any other email and a password like Test@1234
-Phone	Any 10-digit number and any 6-digit code except 000000
+Some Figma items are not finished yet, such as the pricing screen, a few booking cards, and exact icons and spacing.# Creators.app
 
-After login, add a photo, name and username, then click Continue.
+A frontend assignment built with React, JavaScript, CSS and Vite from a Figma design. It covers the creator login, profile setup and booking flows. There is no backend, so data is not saved.
 
-Shortcut: add #bookings to the end of the URL and reload to open bookings directly.
+## Run the project
 
-Testing Error States
-Try this	What you see
-Wrong email format	Invalid email message
-Password wrongpass (existing user)	Incorrect password
-Code 000000	Incorrect code
-Username maya	Username already taken
-Photo over 5MB	File too large
-File name containing fail	Upload failed
+Install Node.js 18 or newer, then run:
 
-Use the Demo menu (bottom left on bookings) to see a call 10 minutes away or a live call.
+    npm install
+    npm run dev
 
-Known Limitations
-Brands/Fans switch, "Schedule a brand call" and booking link card are not built
-Earnings, summary and barter collaboration cards are not built
-Pricing tab is a placeholder
-Icons and spacing do not exactly match Figma
-Google sign-in, Apple sign-in and video calls are not real
-Future Improvements
-Complete the missing screens and cards
-Match the Figma design more closely
-Improve the mobile layout (the side menu is hidden on small screens)
-Add a backend for login, data storage and payments
-Author
+## Demo login
 
-Chetna Salunke – Frontend Developer
+Email: aanya@example.com
+Password: any password except wrongpass
+
+To open bookings directly, add #bookings to the end of the URL and reload.
+
+## Note
+
+Some Figma items are not finished yet, such as the pricing screen, a few booking cards, and exact icons and spacing.
